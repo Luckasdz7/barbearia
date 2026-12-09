@@ -131,3 +131,4 @@ Se preferir criar o banco manualmente, importe o arquivo `banco.sql` pelo phpMyA
 ## Autor
 
 Desenvolvido por **Lucas Daniel** como projeto acadêmico.
+Video sobre o projeto: https://youtu.be/zjBcrUO6vTM
